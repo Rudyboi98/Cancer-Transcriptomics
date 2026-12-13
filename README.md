@@ -4,7 +4,7 @@ Does a change repeat across matched samples? Subtract each reference value from 
 
 The two-sided sign test assumes independent pairs and equally likely directions under the null. Ties contribute to the median and are excluded from the test. All ties return p = 1 by convention. These are unadjusted exploratory p-values. Use an appropriate count model and multiplicity correction for genome-wide inference. Raw counts are unsuitable here.
 
-![Median paired difference in log2 expression on synthetic data](sample/preview.svg)
+![Median paired difference in log2 expression on synthetic data](preview.svg)
 
 ## Run locally
 

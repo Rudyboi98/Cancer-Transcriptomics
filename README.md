@@ -15,7 +15,7 @@ python analyze.py
 python -m unittest -v
 ```
 
-Compare the output in `results/` with [the example summary](sample/summary.csv). For a separate local CSV run `python analyze.py my_data.csv --out results`. Use the exact header below and one unique row per combination of the first two columns.
+Compare the output in `results/` with [the example summary](summary.csv). For a separate local CSV run `python analyze.py my_data.csv --out results`. Use the exact header below and one unique row per combination of the first two columns.
 
 ```csv
 gene,pair,reference_log2,tumor_log2

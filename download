@@ -1,7 +1,0 @@
-__pycache__/
-results/
-*.csv
-!example.csv
-!sample/summary.csv
-.env
-private/
